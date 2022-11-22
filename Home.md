@@ -10,3 +10,6 @@ the principle in the DVA_workbench is the same as in any DVA analysis.
 4. define DVA analysis parameters and targets
 5. run calculation
 6. analyse results
+
+## Prerequisite
+Due to the use of Assembly3, and pandas, you need to use freecad linkbranch from Realthunder to be able to use DVA workbench. this may evolve in the future depending on the sold of a rmaining bug in assy3 on the main branch (but in this case pandas will need to br added also0
